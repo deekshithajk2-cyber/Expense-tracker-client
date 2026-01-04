@@ -1,0 +1,1 @@
+export const baseUrl = "https://expense-tracker-server-buff.onrender.com";
